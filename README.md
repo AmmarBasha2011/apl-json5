@@ -1,3 +1,5 @@
+Last updated: 2026-12-10
+
 # مكتبة json5 للغة APL
 
 مكتبة json5 للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `json5`.
